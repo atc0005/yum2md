@@ -29,9 +29,11 @@ LoopLabel:
 		fields, action := checkupdate.ProcessLine(line, &incompleteFields)
 		switch {
 		case action.SkipLine:
+			// fmt.Println("DEBUG: action.SkipLine triggered")
 			continue
 
 		case action.StopProcessing:
+			// fmt.Println("DEBUG: action.StopProcessing triggered")
 			break LoopLabel
 		}
 
@@ -48,8 +50,14 @@ LoopLabel:
 		// }
 
 		// Skip over any lines which do not contain a separator character in expected fields.
-		if !checkupdate.CollectionContainsPackageNameSeparator(fields) {
-			// fmt.Println("Skipping line due to collectionContainsPackageNameSeparator check")
+		// if !checkupdate.CollectionContainsPackageNameSeparator(fields) {
+		// 	fmt.Println("Skipping line due to collectionContainsPackageNameSeparator check")
+		// 	fmt.Printf("SKIPPED:%q\n", fields)
+		// 	continue
+		// }
+
+		if !checkupdate.CollectionContainsExpectedFieldFormatting(fields) {
+			// fmt.Println("Skipping line due to CollectionContainsExpectedFieldFormatting check")
 			// fmt.Printf("SKIPPED:%q\n", fields)
 			continue
 		}
