@@ -26,6 +26,17 @@ The following types of changes will be recorded in this file:
 
 - placeholder
 
+## [v0.2.2] - 2026-11-30
+
+### Changed
+
+- (GH-64) Build Image: Bump atc0005/go-ci from go-ci-oldstable-build-v0.23.20 to go-ci-oldstable-build-v0.23.30 in /dependabot/docker/builds
+- (GH-56) CI Dependency: Bump actions/checkout from 6 to 7
+
+### Fixed
+
+- (GH-67) Refactor check-update pkg ver repo column matching
+
 ## [v0.2.1] - 2026-05-19
 
 ### Fixed
@@ -72,7 +83,8 @@ Markdown-formatted table on stdout.
 
 See the project README for additional details.
 
-[Unreleased]: https://github.com/atc0005/yum2md/compare/v0.2.1...HEAD
+[Unreleased]: https://github.com/atc0005/yum2md/compare/v0.2.2...HEAD
+[v0.2.2]: https://github.com/atc0005/yum2md/releases/tag/v0.2.2
 [v0.2.1]: https://github.com/atc0005/yum2md/releases/tag/v0.2.1
 [v0.2.0]: https://github.com/atc0005/yum2md/releases/tag/v0.2.0
 [v0.1.2]: https://github.com/atc0005/yum2md/releases/tag/v0.1.2
